@@ -1,4 +1,4 @@
-import read from '../reader';
+import read from '../reader.js';
 
 describe('read function', () => {
   test('возвращает buffer с закодированной строкой', async () => {

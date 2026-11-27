@@ -1,4 +1,4 @@
-import json from '../parser';
+import json from '../parser.js';
 
 describe('json function', () => {
   test('декодирует ArrayBuffer обратно в строку', async () => {

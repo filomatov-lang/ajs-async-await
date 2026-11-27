@@ -1,5 +1,5 @@
-import read from './reader';
-import json from './parser';
+import read from './reader.js';
+import json from './parser.js';
 
 export default class GameSavingLoader {
   static async load() {

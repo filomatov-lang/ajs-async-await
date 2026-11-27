@@ -1,6 +1,6 @@
-import GameSavingLoader from '../app';
-import read from '../reader';
-import json from '../parser';
+import GameSavingLoader from '../app.js';
+import read from '../reader.js';
+import json from '../parser.js';
 
 jest.mock('../reader');
 jest.mock('../parser');
