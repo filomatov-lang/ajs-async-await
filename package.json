@@ -1,0 +1,45 @@
+{
+  "name": "ajs-async-await",
+  "version": "1.0.0",
+  "description": "**Легенда**",
+  "homepage": "https://github.com/filomatov-lang/ajs-async-await#readme",
+  "bugs": {
+    "url": "https://github.com/filomatov-lang/ajs-async-await/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/filomatov-lang/ajs-async-await.git"
+  },
+  "author": "Filomatov Andrei",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "build:dev": "webpack --mode development",
+    "lint": "eslint .",
+    "lint:fix": " eslint . --fix",
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.29.7",
+    "@babel/core": "^7.29.13",
+    "@babel/preset-env": "^7.29.14",
+    "babel-loader": "^10.1.1",
+    "css-loader": "^7.1.5",
+    "eslint": "^8.57.1",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-jest": "^29.17.2",
+    "html-webpack-plugin": "^5.6.8",
+    "jest": "^29.7.0",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.1",
+    "webpack-dev-server": "^6.1.0"
+  },
+  "dependencies": {
+    "core-js": "^3.51.0"
+  }
+}
