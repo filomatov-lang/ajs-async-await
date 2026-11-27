@@ -19,10 +19,4 @@
       rules: { 'jest/prefer-expect-assertions': 'off' },
     },
   ],
-  rules: {
-    'import/extensions': ['error', 'always', {
-      js: 'always',
-      jsx: 'never',
-    }],
-  },
 };
